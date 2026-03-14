@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karaj Lab — University of Toledo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <a href="#home" class="nav-logo">
+            <span class="logo-k">K</span><span class="logo-text">ARAJ LAB</span>
+        </a>
+        <div class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#research" class="nav-link">Research</a>
+            <a href="#publications" class="nav-link">Publications</a>
+            <a href="#people" class="nav-link">People</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div class="mobile-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#people" class="nav-link">People</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </div>
+</nav>
+
+<!-- ========== HERO / HOME ========== -->
+<section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <div class="hero-badge fade-in">Department of Chemistry &amp; Biochemistry</div>
+        <h1 class="hero-title fade-in" style="animation-delay:0.15s">
+            Karaj Lab
+        </h1>
+        <p class="hero-subtitle fade-in" style="animation-delay:0.3s">
+            Chemical Biology &amp; Induced Proximity
+        </p>
+        <p class="hero-desc fade-in" style="animation-delay:0.45s">
+            We design bifunctional small molecules to reprogram cellular signaling, 
+            leveraging induced proximity and post-translational modification editing 
+            for therapeutic discovery.
+        </p>
+        <div class="hero-affil fade-in" style="animation-delay:0.6s">
+            <span class="affil-marker"></span>
+            University of Toledo, Ohio
+        </div>
+        <div class="hero-cta fade-in" style="animation-delay:0.7s">
+            <a href="#research" class="btn btn-primary">Our Research</a>
+            <a href="#contact" class="btn btn-outline">Join the Lab</a>
+        </div>
+    </div>
+    <div class="hero-figure fade-in" style="animation-delay:0.5s">
+        <img src="images/graphical_abstract.png" alt="GRIPs platform overview — graphical abstract showing platform development and applications">
+    </div>
+    <div class="hero-scroll-hint fade-in" style="animation-delay:1s">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+    </div>
+</section>
+
+<!-- ========== RESEARCH ========== -->
+<section id="research" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag scroll-reveal">What We Do</span>
+            <h2 class="section-title scroll-reveal">Research</h2>
+            <p class="section-lead scroll-reveal">
+                Our lab develops next-generation proximity-inducing molecules to control 
+                post-translational modifications with precision. We combine organic synthesis, 
+                chemical biology, and cell biology to create tools that reprogram cellular 
+                signaling and open new therapeutic avenues.
+            </p>
+        </div>
+
+        <div class="research-grid">
+            <!-- Area 1 -->
+            <div class="research-card scroll-reveal">
+                <div class="research-card-number">01</div>
+                <h3>Proximity-Inducing Chimeras</h3>
+                <p>
+                    We design bifunctional small molecules — including GRIPs (GRoup-transfer 
+                    chimeras for Inducing Proximity) — that recruit endogenous enzymes to 
+                    target proteins, enabling catalytic editing of post-translational 
+                    modifications such as phosphorylation and O-GlcNAcylation.
+                </p>
+                <div class="research-card-img">
+                    <img src="images/figure1.png" alt="GRIPs concept and dephosphorylation platform">
+                </div>
+            </div>
+            <!-- Area 2 -->
+            <div class="research-card scroll-reveal" style="animation-delay:0.15s">
+                <div class="research-card-number">02</div>
+                <h3>Group-Transfer Chemistry</h3>
+                <p>
+                    A central challenge is developing cleavable linker chemistry compatible 
+                    with diverse inhibitor scaffolds. We engineer tunable group-transfer handles 
+                    targeting cysteine and lysine residues, expanding the toolkit from ~42 handles 
+                    and &gt;5,000 compatible inhibitor–residue pairs.
+                </p>
+                <div class="research-card-img">
+                    <img src="images/figure3.png" alt="O-GlcNAc editing GRIPs platform">
+                </div>
+            </div>
+            <!-- Area 3 -->
+            <div class="research-card scroll-reveal" style="animation-delay:0.3s">
+                <div class="research-card-number">03</div>
+                <h3>Therapeutic Applications</h3>
+                <p>
+                    Our chimeras address unmet clinical needs: preventing rebound signaling 
+                    upon JAK inhibitor withdrawal, achieving more potent STAT3 inhibition, 
+                    enabling persistent EGFR suppression, and activating EGFR signaling to 
+                    selectively kill oncogenic-KRAS cancer cells.
+                </p>
+                <div class="research-card-img">
+                    <img src="images/figure2.png" alt="Fully endogenous dephosphorylation GRIPs applications">
+                </div>
+            </div>
+        </div>
+
+        <!-- Highlight strip -->
+        <div class="research-highlights scroll-reveal">
+            <div class="highlight-item">
+                <div class="highlight-number">6</div>
+                <div class="highlight-label">GRIPs Classes</div>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+                <div class="highlight-number">3</div>
+                <div class="highlight-label">PTMs Targeted</div>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+                <div class="highlight-number">42</div>
+                <div class="highlight-label">Group-Transfer Handles</div>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+                <div class="highlight-number">5000+</div>
+                <div class="highlight-label">Compatible Inhibitors</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== PUBLICATIONS ========== -->
+<section id="publications" class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag scroll-reveal">Selected Works</span>
+            <h2 class="section-title scroll-reveal">Publications</h2>
+        </div>
+
+        <div class="pub-list">
+            <!-- Pub 1 -->
+            <article class="pub-item scroll-reveal">
+                <div class="pub-year">2026</div>
+                <div class="pub-content">
+                    <h4 class="pub-title">A Scalable Design for Proximity-Inducing Molecules</h4>
+                    <p class="pub-authors">
+                        <strong>Karaj E,*</strong> Venkatarangan V,* Sindi SH,* Siriwongsup S,* Lee C,* 
+                        Pergu R, Sreekanth V, Kailass K, Tran K, Singh P, Singh S, Kawai J, Fung JE, 
+                        Tefera M, Dhaliwal R, Chaudhary SK, Keyes A, Sadagopan A, Boatner L, Shah NH, 
+                        Fehl C, Backus KM, Choudhary A.
+                    </p>
+                    <p class="pub-journal">
+                        <em>bioRxiv</em> (2026). doi: 10.64898/2026.02.20.706349
+                    </p>
+                    <div class="pub-tags">
+                        <span class="pub-tag">GRIPs</span>
+                        <span class="pub-tag">Induced Proximity</span>
+                        <span class="pub-tag">PTM Editing</span>
+                    </div>
+                </div>
+            </article>
+            <!-- Pub 2 -->
+            <article class="pub-item scroll-reveal">
+                <div class="pub-year">2026</div>
+                <div class="pub-content">
+                    <h4 class="pub-title">Lysine Targeting Group-Transfer Chimeras for Proximity Induction</h4>
+                    <p class="pub-authors">
+                        Singh S, <strong>Karaj E,</strong> et al.
+                    </p>
+                    <p class="pub-journal">
+                        <em>Angew. Chem. Int. Ed.</em> (2026).
+                    </p>
+                    <div class="pub-tags">
+                        <span class="pub-tag">SuFA Handles</span>
+                        <span class="pub-tag">Lysine Chemistry</span>
+                    </div>
+                </div>
+            </article>
+            <!-- Pub 3 -->
+            <article class="pub-item scroll-reveal">
+                <div class="pub-year">2025</div>
+                <div class="pub-content">
+                    <h4 class="pub-title">Ultrasmall Chemogenetic Tags with Group-Transfer Ligands</h4>
+                    <p class="pub-authors">
+                        Sreekanth V, <strong>Karaj E,</strong> et al.
+                    </p>
+                    <p class="pub-journal">
+                        <em>Angew. Chem. Int. Ed.</em> 64, e202506997 (2025).
+                    </p>
+                    <div class="pub-tags">
+                        <span class="pub-tag">Chemogenetics</span>
+                        <span class="pub-tag">Group Transfer</span>
+                    </div>
+                </div>
+            </article>
+            <!-- Pub 4 -->
+            <article class="pub-item scroll-reveal">
+                <div class="pub-year">2025</div>
+                <div class="pub-content">
+                    <h4 class="pub-title">Phosphorylation-Inducing Molecules for Regulating Dynamic Cellular Processes</h4>
+                    <p class="pub-authors">
+                        Pergu R, <strong>Karaj E,</strong> et al.
+                    </p>
+                    <p class="pub-journal">
+                        <em>J. Am. Chem. Soc.</em> 147, 25316–25324 (2025).
+                    </p>
+                    <div class="pub-tags">
+                        <span class="pub-tag">Phase Separation</span>
+                        <span class="pub-tag">Phosphorylation</span>
+                    </div>
+                </div>
+            </article>
+            <!-- Pub 5 -->
+            <article class="pub-item scroll-reveal">
+                <div class="pub-year">2023</div>
+                <div class="pub-content">
+                    <h4 class="pub-title">Development and Applications of Chimera Platforms for Tyrosine Phosphorylation</h4>
+                    <p class="pub-authors">
+                        Pergu R, <strong>Karaj E,</strong> et al.
+                    </p>
+                    <p class="pub-journal">
+                        <em>ACS Cent. Sci.</em> 9, 1558–1566 (2023).
+                    </p>
+                    <div class="pub-tags">
+                        <span class="pub-tag">Tyrosine Phosphorylation</span>
+                        <span class="pub-tag">Chemical Biology</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <p class="pub-note scroll-reveal">
+            For a complete list of publications, visit 
+            <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar &rarr;</a>
+        </p>
+    </div>
+</section>
+
+<!-- ========== PEOPLE ========== -->
+<section id="people" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag scroll-reveal">Our Team</span>
+            <h2 class="section-title scroll-reveal">People</h2>
+        </div>
+
+        <!-- PI -->
+        <div class="pi-card scroll-reveal">
+            <div class="pi-photo">
+                <div class="pi-photo-placeholder">
+                    <span>EK</span>
+                </div>
+            </div>
+            <div class="pi-info">
+                <h3>Endri Karaj, Ph.D.</h3>
+                <p class="pi-role">Principal Investigator &amp; Assistant Professor</p>
+                <p class="pi-bio">
+                    Dr. Karaj joins the Department of Chemistry &amp; Biochemistry at the 
+                    University of Toledo as an incoming Assistant Professor. He completed 
+                    his postdoctoral training at the Broad Institute of MIT and Harvard in the 
+                    laboratory of Dr. Amit Choudhary, where he co-led the development of the 
+                    GRIPs (GRoup-transfer chimeras for Inducing Proximity) platform — a 
+                    scalable approach for editing post-translational modifications using 
+                    bifunctional small molecules. His research integrates organic chemistry, 
+                    chemical biology, and cell biology to develop next-generation 
+                    proximity-inducing therapeutics.
+                </p>
+                <div class="pi-links">
+                    <a href="mailto:endri.karaj@utoledo.edu" class="pi-link">Email</a>
+                    <a href="https://scholar.google.com/" target="_blank" rel="noopener" class="pi-link">Google Scholar</a>
+                    <a href="https://twitter.com/" target="_blank" rel="noopener" class="pi-link">Twitter / X</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Open Positions -->
+        <div class="positions-banner scroll-reveal">
+            <div class="positions-content">
+                <h3>We're Recruiting!</h3>
+                <p>
+                    The Karaj Lab is actively seeking motivated graduate students, postdoctoral 
+                    researchers, and undergraduate researchers to join our team. We value 
+                    curiosity, rigor, and collaborative science.
+                </p>
+                <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            </div>
+            <div class="positions-roles">
+                <div class="role-chip">Graduate Students</div>
+                <div class="role-chip">Postdoctoral Fellows</div>
+                <div class="role-chip">Undergraduates</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag scroll-reveal">Get in Touch</span>
+            <h2 class="section-title scroll-reveal">Contact</h2>
+        </div>
+
+        <div class="contact-grid scroll-reveal">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 8L2 4"/>
+                    </svg>
+                </div>
+                <h4>Email</h4>
+                <a href="mailto:endri.karaj@utoledo.edu">endri.karaj@utoledo.edu</a>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </div>
+                <h4>Address</h4>
+                <p>
+                    Department of Chemistry &amp; Biochemistry<br>
+                    University of Toledo<br>
+                    2801 W Bancroft St<br>
+                    Toledo, OH 43606
+                </p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>
+                    </svg>
+                </div>
+                <h4>Connect</h4>
+                <div class="contact-social">
+                    <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter / X</a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-left">
+            <span class="footer-logo"><span class="logo-k">K</span>ARAJ LAB</span>
+            <p>Chemical Biology &amp; Induced Proximity</p>
+            <p>University of Toledo</p>
+        </div>
+        <div class="footer-right">
+            <p>&copy; 2026 Karaj Lab. All rights reserved.</p>
+            <p class="footer-note">
+                Research figures shown under 
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
